@@ -32,7 +32,7 @@ py -3 -m venv .venv
 python -m pip install --upgrade pip
 pip install -r requirements.txt
 Copy-Item .env.example .env
-python manage.py makemigrations liquidation
+python manage.py makemigrations liquidationLLLLLL
 python manage.py migrate
 python manage.py createsuperuser
 python manage.py runserver
